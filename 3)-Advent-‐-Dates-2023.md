@@ -16,7 +16,7 @@ December Date, Game Name, Discount, Date Confirmed?, Dev Reconfirmed?
 13.
 14.
 15.
-16. Thoru Yamamoto's "A Little Tree", free
+16. Secret Game, free
 17.
 18.
 19.
