@@ -16,7 +16,9 @@ Have a look for the dates here:
 Interested in bringing your Playdate Game into the Playdate-Advent Calendar 2023?
 
 **How to submit**?
-We are still figuring that out, pick up the conversion with the person you heared from to reserve a date.
+
+We are still figuring out, where to store the data.
+For now pick up the conversion with the person you heared from to reserve a date.
 In terms of the needed data, we'll get back to you.
 
 
