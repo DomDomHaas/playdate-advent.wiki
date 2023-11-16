@@ -8,7 +8,8 @@ We try to keep curation to a minimum, but we might have to move games to differe
 
 Have a look for the dates here:
 
-[[Advent - Dates 2023](https://www.notion.so/Advent-Dates-2023-3f889acba60e4b8c99458c48879899d4?pvs=21)](https://www.notion.so/Advent-Dates-2023-3f889acba60e4b8c99458c48879899d4?pvs=21)
+[[Advent - Dates 2023](https://github.com/DomDomHaas/playdate-advent/wiki/3)-Advent-%E2%80%90-Dates-2023)
+
 
 **Yeah what so you think?**
 
