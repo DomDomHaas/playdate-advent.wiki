@@ -1,4 +1,4 @@
-|December Date|Game Name|Discount|Date Confirmed?|Dev Reconfirmed?|
+December Date, Game Name, Discount, Date Confirmed?, Dev Reconfirmed?
 
 
 1. Example: MakiMaker, 30%, Yes, No
