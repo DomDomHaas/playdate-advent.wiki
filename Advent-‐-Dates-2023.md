@@ -1,4 +1,4 @@
-December Date, Game Name, Game Dev, Discount, Date Confirmed?, Dev Reconfirmed?
+December Date, Game Dev, Discount, Date Confirmed?, Dev Reconfirmed?
 
 
 1. Example: MakiMaker, 30%, Yes, No
@@ -7,16 +7,16 @@ December Date, Game Name, Game Dev, Discount, Date Confirmed?, Dev Reconfirmed?
 4.
 5.
 6.
-7.
+7. King of Shibuya, 
 8.
-9. Secrect Project, Xania_Lasagna
+9. Xania_Lasagna, 
 10.
 11.
 12.
 13.
 14.
 15.
-16. Secret Game, Gingerbeardman, free
+16. Gingerbeardman, free
 17.
 18.
 19.
