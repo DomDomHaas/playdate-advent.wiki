@@ -1,7 +1,6 @@
-December Date, Game Dev, Discount, Date Confirmed?, Dev Reconfirmed?
+December Date, Game Dev
 
-
-1. Example: MakiMaker, 30%, Yes, No
+1.
 2. 
 3. 
 4.
@@ -16,13 +15,13 @@ December Date, Game Dev, Discount, Date Confirmed?, Dev Reconfirmed?
 13.
 14.
 15.
-16. Gingerbeardman, free
+16. Gingerbeardmam, 
 17.
 18.
 19.
 20.
 21.
-22.
+22. PizzaFuelDev, , 
 23.
 24.
 
