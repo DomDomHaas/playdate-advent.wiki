@@ -7,7 +7,7 @@ December Date, Game Dev
 5.
 6.
 7. King of Shibuya, 
-8.
+8. Schyzo, 
 9. Xania_Lasagna, 
 10.
 11.
