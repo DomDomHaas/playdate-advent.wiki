@@ -17,7 +17,7 @@ December Date, Game Dev
 15.
 16. Gingerbeardman
 17.
-18.
+18. Jomote
 19.
 20.
 21.
