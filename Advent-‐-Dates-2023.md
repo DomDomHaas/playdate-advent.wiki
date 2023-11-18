@@ -6,22 +6,22 @@ December Date, Game Dev
 4.
 5. Ledbetter
 6.
-7. King of Shibuya, 
-8. Schyzo, 
-9. Xania_Lasagna, 
+7. King of Shibuya
+8. Schyzo
+9. XaniaLasagna
 10.
 11.
-12. Alex May, 
+12. Alex May
 13.
 14.
 15.
-16. Gingerbeardmam, 
+16. Gingerbeardman
 17.
 18.
 19.
 20.
 21.
-22. PizzaFuelDev, , 
+22. PizzaFuelDev
 23.
 24.
 
