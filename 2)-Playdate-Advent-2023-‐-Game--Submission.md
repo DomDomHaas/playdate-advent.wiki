@@ -11,15 +11,16 @@ Have a look for the dates here:
 [Advent - Dates 2023](https://github.com/DomDomHaas/playdate-advent/wiki/Advent-%E2%80%90-Dates-2023)
 
 
-**Yeah what so you think?**
 
 Interested in bringing your Playdate Game into the Playdate-Advent Calendar 2023?
 
 **How to submit**?
 
 We are still figuring out, where to store the data.
-For now pick up the conversion with the person you heared from to reserve a date.
-In terms of the needed data, we'll get back to you.
+
+For now contact Dominik Haas via Discord (domhaas) or Twitter / X (@domdomhaas) to reserve a date.
+
+We'll get back to you to for the uploading, please prepare theses things:
 
 
 **What to submit for a calendar entry:**
@@ -32,5 +33,5 @@ In terms of the needed data, we'll get back to you.
 - [itch.io](http://itch.io/) url
 (sorry I don’t think we can do Games on Catalog only games, since it’s a community thing)
 - Also the [itch.io](http://itch.io/) widget (iframe-code, how to get that → [[instruction here](https://itch.io/docs/creators/widget)](https://itch.io/docs/creators/widget))
-- Catalog Url (optional, also check yourswlf if a sale is possible)
+- Catalog Url (optional, also check yourself if a sale is possible)
 - Screenshots / gifs: if you have any specific ones? Otherwise we would just use the ones available [itch.io](http://itch.io/)
