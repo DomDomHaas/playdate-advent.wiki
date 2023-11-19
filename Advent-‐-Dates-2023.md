@@ -3,7 +3,7 @@ December Date, Game Dev
 1.
 2. 
 3. 
-4.
+4. pawprints
 5. Ledbetter
 6.
 7. King of Shibuya
@@ -27,7 +27,6 @@ December Date, Game Dev
 
 No Date choosen yet:
 - Goloso Games
-- pawprints
 - Klickaffen Studio
 - moufloncloud
 - Toad
