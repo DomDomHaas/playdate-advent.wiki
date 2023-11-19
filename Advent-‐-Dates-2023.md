@@ -23,11 +23,10 @@ December Date, Game Dev
 21.
 22. PizzaFuelDev
 23.
-24.
+24. Pixel Ghost
 
 No Date choosen yet:
 - Goloso Games
 - pawprints
 - Klickaffen Studio
 - moufloncloud
-- Pixel Ghost
