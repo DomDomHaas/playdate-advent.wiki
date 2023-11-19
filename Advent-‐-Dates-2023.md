@@ -16,7 +16,7 @@ December Date, Game Dev
 14.
 15.
 16. Gingerbeardman
-17.
+17. Nino von Hooff
 18. Jomote
 19.
 20.
@@ -25,4 +25,9 @@ December Date, Game Dev
 23.
 24.
 
-
+No Date choosen yet:
+- Goloso Games
+- pawprints
+- Klickaffen Studio
+- moufloncloud
+- Pixel Ghost
