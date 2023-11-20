@@ -16,22 +16,20 @@ Interested in bringing your Playdate Game into the Playdate-Advent Calendar 2023
 
 **How to submit**?
 
-We are still figuring out, where to store the data.
+Contact Dominik Haas via Discord (domhaas) or Twitter / X (@domdomhaas) to reserve a date.
+We'll add you to the Playdate Devrestaurant discord for futher communication.
 
-For now contact Dominik Haas via Discord (domhaas) or Twitter / X (@domdomhaas) to reserve a date.
-
-We'll get back to you to for the uploading, please prepare theses things:
-
+Send these info via DM to Dominik, Xania or PizzaFuelDev.
 
 **What to submit for a calendar entry:**
 
 - Game Name
-- Game Icon (ideally the “launcher” icon from the game directly)
+- Game card.png (from the launcher images in the build)
+- Game icon.png (also from the launcher images see [inside Playdate Docu](https://sdk.play.date/1.13.2/Inside%20Playdate.html#pdxinfo))
 - The discount %
 - Your preferred advent date, when the advent date is already taking will pick the next possible
     - Once you have confirmation from us on the date make sure you enter the sale starting on that date on [[itch.io](http://itch.io/)](http://[itch.io](http://itch.io/)) yourself
-- [itch.io](http://itch.io/) url
-(sorry I don’t think we can do Games on Catalog only games, since it’s a community thing)
+- [itch.io](http://itch.io/) itch.io url
 - Also the [itch.io](http://itch.io/) widget (iframe-code, how to get that → [[instruction here](https://itch.io/docs/creators/widget)](https://itch.io/docs/creators/widget))
-- Catalog Url (optional, also check yourself if a sale is possible)
+- Catalog url if you have (No idea how the catalog sales work, if you can add one feel free to do it on the same date)
 - Screenshots / gifs: if you have any specific ones? Otherwise we would just use the ones available [itch.io](http://itch.io/)
