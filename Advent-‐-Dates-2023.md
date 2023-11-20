@@ -26,7 +26,6 @@ December Date, Game Dev
 24. Therussianbeargame
 
 No Date choosen yet:
-- Goloso Games
 - Klickaffen Studio
 - moufloncloud
 - Toad (would appreciate an early date)
