@@ -5,7 +5,7 @@ December Date, Game Dev
 3. 
 4. pawprints
 5. Ledbetter
-6.
+6. Gosolo Games
 7. King of Shibuya
 8. Schyzo
 9. XaniaLasagna
