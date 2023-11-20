@@ -18,7 +18,7 @@ December Date, Game Dev
 16. Gingerbeardman
 17. Nino von Hooff
 18. Jomote
-19. Damos Games
+19. Damos Games 
 20. Orkn
 21.
 22. PizzaFuelDev
