@@ -10,11 +10,11 @@ December Date, Game Dev
 8. Schyzo<br>
 9. XaniaLasagna<br>
 10. Pixel Ghost<br>
-11.
+11.<br>
 12. Alex May<br>
-13.
-14.
-15.
+13.<br>
+14.<br>
+15.<br>
 16. Gingerbeardman<br>
 17. Nino von Hooff<br>
 18. Jomote<br>
