@@ -22,7 +22,7 @@ December Date, Game Dev
 20. Orkn
 21. Matt Hacket
 22. PizzaFuelDev
-23.
+23. Secrect Dev
 24. Therussianbeargame
 
 No Date choosen yet:
