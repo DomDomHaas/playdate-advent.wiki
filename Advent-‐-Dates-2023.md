@@ -23,7 +23,7 @@ December Date, Game Dev
 21.
 22. PizzaFuelDev
 23.
-24. 
+24. Therussianbeargame
 
 No Date choosen yet:
 - Goloso Games
