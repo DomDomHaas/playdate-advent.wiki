@@ -1,31 +1,31 @@
 December Date, Game Dev
 
-1.ShmorkGames
+1.ShmorkGames<br>
 2. 
 3. 
-4. pawprints
-5. Ledbetter
-6. Gosolo Games
-7. King of Shibuya
-8. Schyzo
-9. XaniaLasagna
-10. Pixel Ghost
+4. pawprints<br>
+5. Ledbetter<br>
+6. Gosolo Games<br>
+7. King of Shibuya<br>
+8. Schyzo<br>
+9. XaniaLasagna<br>
+10. Pixel Ghost<br>
 11.
-12. Alex May
+12. Alex May<br>
 13.
 14.
 15.
-16. Gingerbeardman
-17. Nino von Hooff
-18. Jomote
-19. Damos Games 
-20. Orkn
-21. Matt Hacket
-22. PizzaFuelDev
-23. Secrect Dev
-24. Therussianbeargame
+16. Gingerbeardman<br>
+17. Nino von Hooff<br>
+18. Jomote<br>
+19. Damos Games <br>
+20. Orkn<br>
+21. Matt Hacket<br>
+22. PizzaFuelDev<br>
+23. Secrect Dev<br>
+24. Therussianbeargame<br>
 
-No Date choosen yet:
-- Klickaffen Studio
-- moufloncloud
-- Toad (would appreciate an early date)
+No Date choosen yet:<br>
+- Klickaffen Studio<br>
+- moufloncloud<br>
+- Toad (would appreciate an early date)<br>
