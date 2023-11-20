@@ -9,7 +9,7 @@ December Date, Game Dev
 7. King of Shibuya
 8. Schyzo
 9. XaniaLasagna
-10.
+10. Pixel Ghost
 11.
 12. Alex May
 13.
@@ -23,7 +23,7 @@ December Date, Game Dev
 21.
 22. PizzaFuelDev
 23.
-24. Pixel Ghost
+24. 
 
 No Date choosen yet:
 - Goloso Games
