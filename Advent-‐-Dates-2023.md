@@ -17,7 +17,7 @@ December Date, Game Dev
 15.<br>
 16. Gingerbeardman<br>
 17. Nino von Hooff<br>
-18. Jomote<br>
+18. <br>
 19. Damos Games <br>
 20. Orkn<br>
 21. Matt Hacket<br>
