@@ -27,5 +27,4 @@ December Date, Game Dev
 
 No Date choosen yet:<br>
 - Klickaffen Studio<br>
-- moufloncloud<br>
 - Toad (would appreciate an early date)<br>
