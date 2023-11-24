@@ -27,3 +27,5 @@ December Date, Game Dev
 
 No Date choosen yet:<br>
 - Klickaffen Studio<br>
+- Jongjungbu <br>
+- James Gameboy <br>
