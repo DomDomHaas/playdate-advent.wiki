@@ -1,7 +1,7 @@
 December Date, Game Dev
 
 1.ShmorkGames<br>
-2. <br>
+2. Toad <br>
 3. Mouflon cloud<br>
 4. pawprints<br>
 5. Ledbetter<br>
@@ -27,4 +27,3 @@ December Date, Game Dev
 
 No Date choosen yet:<br>
 - Klickaffen Studio<br>
-- Toad (would appreciate an early date)<br>
