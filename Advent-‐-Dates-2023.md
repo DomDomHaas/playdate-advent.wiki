@@ -29,4 +29,3 @@ No Date choosen yet:<br>
 - Klickaffen Studio<br>
 - Jongjungbu <br>
 - James Gameboy <br>
-- SN-Studios <br>
