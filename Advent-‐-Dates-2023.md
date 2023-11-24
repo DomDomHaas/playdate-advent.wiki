@@ -10,14 +10,14 @@ December Date, Game Dev
 8. Schyzo<br>
 9. XaniaLasagna<br>
 10. Pixel Ghost<br>
-11.GrimTalin <br>
+11. GrimTalin <br>
 12. Alex May<br>
 13.<br>
 14.<br>
 15.<br>
 16. Gingerbeardman<br>
 17. Nino von Hooff<br>
-18. <br>
+18. Fev <br>
 19. Damos Games <br>
 20. Orkn<br>
 21. Matt Hacket<br>
