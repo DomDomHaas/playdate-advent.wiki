@@ -20,7 +20,7 @@ December Date, Game Dev
 18. Fev <br>
 19. Damos Games <br>
 20. Orkn<br>
-21. Matt Hacket<br>
+21. <br>
 22. PizzaFuelDev<br>
 23. Secrect Dev<br>
 24. Therussianbeargame<br>
