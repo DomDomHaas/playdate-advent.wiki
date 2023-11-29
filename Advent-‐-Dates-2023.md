@@ -13,7 +13,7 @@ December Date, Game Dev
 11. GrimTalin <br>
 12. Alex May<br>
 13. Mac <br>
-14.<br>
+14. Klickaffen Studio<br>
 15. SN-Studios<br>
 16. Gingerbeardman<br>
 17. Nino von Hooff<br>
@@ -26,6 +26,5 @@ December Date, Game Dev
 24. Therussianbeargame<br>
 
 No Date choosen yet:<br>
-- Klickaffen Studio<br>
 - Jongjungbu <br>
 - James Gameboy <br>
